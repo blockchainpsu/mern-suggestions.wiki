@@ -1,0 +1,1 @@
+Copyright &copy; 2020 by **Blockchain@PSU**. All Rights Reserved.
