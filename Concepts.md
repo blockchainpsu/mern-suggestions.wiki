@@ -134,4 +134,4 @@ While multi-line functions must be bracketed and follow that specific format, we
 
 JavaScript is an extremely versatile language, with lots of third-party library support. If you're looking for something that JavaScript can do, it's almost certain that JavaScript can, in fact, do it.
 
-If you want to learn more about JavaScript, there are a lot of good beginner resources; I suggest going to [the main page](https://github.com/blockchainpsu/blockchain-essentials-spring2020/wiki/Full-Stack-Development) and following any of the suggestions.
+If you want to learn more about JavaScript, there are a lot of good beginner resources; I suggest going to [the introduction](https://github.com/blockchainpsu/mern-suggestions/wiki/Introduction) and following any of the suggestions.
