@@ -6,8 +6,6 @@ Briefly, it's a ubiquitous term that encapsulates both backend and frontend deve
 
 There are some arguments that go into the effectiveness of such a model for development, but that's neither here nor there.
 
-Additionally, throughout this module, we'll be making a full-stack `suggestion-app` to apply our concepts into practice.
-
 As a precursor to writing blockchains, smart contracts, and decentralized apps, we need to go back to basics.
 
 We will cover the following:
